@@ -1,5 +1,5 @@
 # Import all api functions.
-from core.operations.api import run_api
+from minihelper.core.operations.api import run_api
 
 print("===============================")
 print("\nRunning tests in test_api.py\n")

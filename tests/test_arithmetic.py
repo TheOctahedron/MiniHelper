@@ -1,7 +1,7 @@
 import pytest 
 
 # Import all arithmetic functions.
-from core.operations.arithmetic import plus, minus, multiply, divide, raise_to_power, percent
+from minihelper.core.operations.arithmetic import plus, minus, multiply, divide, raise_to_power, percent
 
 print("===============================")
 print("\nRunning tests in test_arithmetic.py\n")

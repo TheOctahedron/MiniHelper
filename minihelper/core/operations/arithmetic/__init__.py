@@ -1,9 +1,9 @@
-from core.operations.arithmetic.plus import plus
-from core.operations.arithmetic.minus import minus
-from core.operations.arithmetic.multiply import multiply
-from core.operations.arithmetic.divide import divide
-from core.operations.arithmetic.raise_to_power import raise_to_power
-from core.operations.arithmetic.percent import percent
+from minihelper.core.operations.arithmetic.plus import plus
+from minihelper.core.operations.arithmetic.minus import minus
+from minihelper.core.operations.arithmetic.multiply import multiply
+from minihelper.core.operations.arithmetic.divide import divide
+from minihelper.core.operations.arithmetic.raise_to_power import raise_to_power
+from minihelper.core.operations.arithmetic.percent import percent
 
 
 __all__ = [
