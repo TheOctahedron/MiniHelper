@@ -1,4 +1,4 @@
-from core.operations import (
+from minihelper.core.operations import (
     show_help, change_display_title,
 
     plus, minus, multiply, divide, 

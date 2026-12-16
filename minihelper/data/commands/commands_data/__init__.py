@@ -1,9 +1,9 @@
-from data.commands.add_numeric_aliases import add_numeric_aliases
+from minihelper.data.commands.add_numeric_aliases import add_numeric_aliases
 
-from data.commands.commands_data.api_commands import API_COMMANDS
-from data.commands.commands_data.arithmetic_commands import ARITHMETIC_COMMANDS
-from data.commands.commands_data.text_commands import TEXT_COMMANDS
-from data.commands.commands_data.utility_commands import UTILITY_COMMANDS
+from minihelper.data.commands.commands_data.api_commands import API_COMMANDS
+from minihelper.data.commands.commands_data.arithmetic_commands import ARITHMETIC_COMMANDS
+from minihelper.data.commands.commands_data.text_commands import TEXT_COMMANDS
+from minihelper.data.commands.commands_data.utility_commands import UTILITY_COMMANDS
 
 
 # Create dict for all raw (temporary variable) CLI commands GROUPS 

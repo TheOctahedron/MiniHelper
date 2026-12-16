@@ -1,7 +1,7 @@
 import pytest
 
 # Import all text functions.
-from core.operations.text import txt_lower, txt_reverse, txt_upper
+from minihelper.core.operations.text import txt_lower, txt_reverse, txt_upper
 
 print("===============================")
 print("\nRunning tests in test_text.py\n")

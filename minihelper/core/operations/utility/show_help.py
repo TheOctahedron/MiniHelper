@@ -1,5 +1,5 @@
 def show_help(passed_group=""): 
-    from data import ALL_COMMANDS, ALL_GROUPS
+    from minihelper.data import ALL_COMMANDS, ALL_GROUPS
 
     def show_all_groups():
         print()

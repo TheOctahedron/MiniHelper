@@ -1,20 +1,20 @@
-from core.operations.utility import (
+from minihelper.core.operations.utility import (
     show_help, change_display_title,
 
 )
 
-from core.operations.arithmetic import (
+from minihelper.core.operations.arithmetic import (
     plus, minus, multiply, divide, 
     raise_to_power, percent,
     
 )
 
-from core.operations.text import (
+from minihelper.core.operations.text import (
     txt_lower, txt_upper, txt_reverse,
 
 )
 
-from core.operations.api import (
+from minihelper.core.operations.api import (
     run_api, exchange_rate, 
 
 )

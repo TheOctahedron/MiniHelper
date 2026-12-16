@@ -1,4 +1,4 @@
-from data import ALL_COMMANDS
+from minihelper.data import ALL_COMMANDS
 
 def dispatch(command_key, *args):
     if command_key not in ALL_COMMANDS:

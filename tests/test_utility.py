@@ -1,7 +1,7 @@
 import pytest, sys
 
 # Import all utility functions.
-from core.operations.utility import change_display_title, show_help
+from minihelper.core.operations.utility import change_display_title, show_help
 
 print("===============================")
 print("\nRunning tests in test_utility.py\n")
