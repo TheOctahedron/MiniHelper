@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "minihelper"
-version = "0.2.1"
+version = "0.3.1"
 description = "A simple yet useful CLI-based assistant that provides results via a short command."
 readme = "README.md"
 requires-python = ">=3.10"
