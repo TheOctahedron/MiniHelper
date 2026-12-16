@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "minihelper"
-version = "0.2.0"
+version = "0.2.1"
 description = "A simple yet useful CLI-based assistant that provides results via a short command."
 readme = "README.md"
 requires-python = ">=3.10"
@@ -17,11 +17,8 @@ dependencies = ["httpx"]
 dev = ["pytest", "pytest-mock"]
 
 [project.scripts]
-minihelper = "main:main"
-mh = "main:main"
-
-[tool.setuptools]
-py-modules = ["main"]
+minihelper = "minihelper.main:main"
+mh = "minihelper.main:main"
 
 [tool.setuptools.packages.find]
-include = ["core*", "data*"]
+include = ["minihelper*"]

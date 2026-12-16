@@ -1,6 +1,6 @@
 import argparse, json, sys
 from pathlib import Path
-from core.dispatcher import dispatch
+from minihelper.core.dispatcher import dispatch
 
 """
 '__file__' is a special module variable. It contains the path to the file in which it is defined.

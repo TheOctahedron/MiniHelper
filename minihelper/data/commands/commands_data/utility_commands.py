@@ -1,4 +1,4 @@
-from core import (
+from minihelper.core import (
     show_help, change_display_title,
 )
 

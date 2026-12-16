@@ -1,4 +1,4 @@
-from core import (
+from minihelper.core import (
     txt_lower, txt_reverse, txt_upper,
 )
 

@@ -1,4 +1,4 @@
-from core import run_api, exchange_rate
+from minihelper.core import run_api, exchange_rate
 
 API_COMMANDS = {
     "run_api": {"command_function": run_api, 

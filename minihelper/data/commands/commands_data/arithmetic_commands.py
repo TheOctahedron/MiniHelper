@@ -1,4 +1,4 @@
-from core import (
+from minihelper.core import (
     plus, minus, divide, multiply, 
     raise_to_power, percent,
 )
