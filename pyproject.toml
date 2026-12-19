@@ -21,4 +21,5 @@ minihelper = "minihelper.main:main"
 mh = "minihelper.main:main"
 
 [tool.setuptools.packages.find]
+where = ["src"]
 include = ["minihelper*"]
