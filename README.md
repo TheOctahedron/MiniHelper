@@ -83,3 +83,8 @@ To run the test suite, **install the dev dependencies and run pytest**:
 pip install -e ".[dev]"
 pytest -v
 ```
+
+
+
+
+Copyright © 2026 [TheOctahedron](https://github.com/TheOctahedron)
