@@ -25,47 +25,46 @@ mh plus 5 3
 
 ```text
 MiniHelper/
-├── main.py                             ← CLI entry point (argparse + dispatch)
-├── pyproject.toml                      ← Project configuration, dependencies, and pytest setup
-├── README.md                           ← Project documentation
-├── LICENSE                             ← Open-source license (MIT)
-├── .gitignore                          ← Git ignore rules (e.g., __pycache__, .venv)
-├── .gitattributes                      ← Git line ending normalization
-│
-├── data/                               ← Data & registries (non-code)
-│   ├── __init__.py                     ← Package initializer
-│   └── commands/                       ← All data about the all commands.
-│       ├── __init__.py                 ← Package initializer
-│       ├── add_numeric_aliases.py      ← A function that assigns numeric aliases to a given set of commands
-│       └── commands_data/              ← A folder that stores information about each group of commands
-│           ├── __init__.py             ← Package initializer
-│           ├── arithmetic_commands.py  ← Information about each arithmetic command
-│           └── ...                     ← etc.
-│
-├── docs/                               ← Containing images and other assets for the docs CLI
-│
-├── core/                               ← Core logic
-│   ├── __init__.py                     ← Primary facade (aggregates operations via `__all__`)
-│   ├── dispatcher.py                   ← Routes command name to the correct function
-│   └── operations/                     ← Actual operation functions
-│       ├── __init__.py                 ← Exposes subdirectories (arithmetic, etc.)
-│       │
-│       ├── arithmetic/                 ← Math operations
-│       │   ├── __init__.py             ← Exposes functions via `__all__`
-│       │   ├── plus.py                 ← def plus(a, b): return a + b
-│       │   ├── minus.py                ← def minus(a, b): return a - b
-│       │   ├── multiply.py             ← def multiply(a, b): return a * b
-│       │   ├── divide.py               ← def divide(a, b): return a / b
-│       │   └── ...                     ← etc.
-│       │
-│       ├── utility/                    ← Utility commands
-│       │   ├── __init__.py             ← Exposes functions via `__all__`
-│       │   ├── show_help.py            ← Prints all available commands
-│       │   └── ...                     ← etc.
-│       │
-│       └── ...                         ← Other operation categories.
-│
-└── tests/                              ← Automated tests
+├── .gitattributes                                ← Git line ending normalization
+├── .gitignore                                    ← Git ignore rules (e.g., __pycache__, .venv)
+├── assets/                                       ← Project graphic data
+│   └── screenshots/                              ← Directory for storing screenshots
+├── LICENSE                                       ← Open-source license (MIT)
+├── pyproject.toml                                ← Project configuration, dependencies, and pytest setup
+├── README.md                                     ← Project overview and documentation
+├── src/                                          ← Src layout
+│   └── minihelper/                               ← Main directory
+│       ├── core/                                 ← Core logic
+│       │   ├── __init__.py                       ← Primary facade (aggregates operations via '__all__')
+│       │   ├── dispatcher.py                     ← Routes command name to the correct function
+│       │   └── operations/                       ← Actual operation functions
+│       │       ├── __init__.py                   ← Exposes subdirectories (arithmetic, etc.)
+│       │       ├── api/                          ← API operations
+│       │       ├── arithmetic/                   ← Math operations
+│       │       ├── text/                         ← Text operations
+│       │       ├── utility/                      ← Utility operations
+│       │       └── ...                           ← Similarly with other groups
+│       ├── data/                                 ← Data & registries (non-code)
+│       │   ├── __init__.py                       ← Package initializer
+│       │   ├── config.json                       ← Configs
+│       │   └── operations/                       ← Operations groups data
+│       │       ├── __init__.py                   ← Package initializer
+│       │       ├── api.py                        ← API operations group data
+│       │       ├── arithmetic.py                 ← Arithmetic operations group data
+│       │       ├── helper/                       ← Utility for operations data
+│       │       │   ├── __init__.py               ← Package initializer
+│       │       │   └── add_numeric_aliases.py    ← A function that assigns numeric aliases to a given set of commands
+│       │       ├── text.py                       ← Text operations group data
+│       │       ├── utility.py                    ← Utility operations group data
+│       │       └── ...                           ← Similarly with other groups
+│       └── main.py                               ← CLI entry point (argparse + dispatch)
+└── tests/                                        ← Automated tests
+    ├── __init__.py                               ← Package initializer
+    ├── test_api.py                               ← Tests for API operations group
+    ├── test_arithmetic.py                        ← Tests for arithmetic operations group
+    ├── test_text.py                              ← Tests for text operations group
+    ├── test_utility.py                           ← Tests for utility operations group
+    └── ...                                       ← Similarly with other groups
 ```
 ---
 ### Facade Pattern
